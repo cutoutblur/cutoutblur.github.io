@@ -78,7 +78,7 @@
       Photo Editor
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 26, 2026 · Last updated: November 26, 2026</div>
+    <div class="meta">Effective date: November 26, 2026 · Last updated: December 7, 2026</div>
   </div>
 </header>
 
@@ -86,8 +86,11 @@
   <div class="wrap card">
     <div class="summary">
       In short: Photo Editor edits your photos on your device. Your photos, edited images and face data never leave
-      your phone. The app has no accounts, shows no ads and does not track you. The only data that leaves the device is
-      limited technical diagnostics sent to Google by the on-device ML Kit library, as described in Section 4.
+      your phone, and the app has no accounts. The app is free and shows ads from Google AdMob, which uses your
+      device’s advertising ID and other device data to show and measure ads (Section 5). We collect app usage events
+      tied to a random install ID, and we use Adjust to measure where installs come from (Section 6). Notifications
+      are sent through Firebase Cloud Messaging (Section 7). The on-device ML Kit library sends limited diagnostics to
+      Google (Section 4).
     </div>
 
     <h2>1. Who we are</h2>
@@ -128,13 +131,24 @@
         </tr>
         <tr>
           <td>Internet</td>
-          <td>So Google Play services can download the ML Kit models used for cutout, blur and smoothing, and so ML Kit
-            can send the diagnostics described in Section 4. Your photos are never uploaded.</td>
+          <td>To download the ML Kit models used for cutout, blur and smoothing; to load and show ads; to send the
+            usage and attribution data described in Sections 5 and 6; to receive notifications; and to fetch app
+            settings such as how often ads show. Your photos are never uploaded.</td>
+        </tr>
+        <tr>
+          <td>Notifications<br><span class="muted">(Android 13 and later; you can refuse, or turn them off later in
+            Android settings)</span></td>
+          <td>To show notifications we send you, as described in Section 7.</td>
+        </tr>
+        <tr>
+          <td>Advertising ID<br><span class="muted">(granted automatically; you can reset or delete it in Android
+            settings)</span></td>
+          <td>Used by Google AdMob and Adjust as described in Sections 5 and 6.</td>
         </tr>
       </table>
     </div>
     <p class="muted">
-      The app does not request access to your contacts, camera, microphone, location, call logs, SMS or advertising ID.
+      The app does not request access to your contacts, camera, microphone, location, call logs or SMS.
     </p>
 
     <h2>4. Information collected by Google ML Kit</h2>
@@ -160,11 +174,74 @@
       <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     </ul>
 
-    <h2>5. Information we collect ourselves</h2>
+    <h2>5. Advertising</h2>
     <p>
-      We do not collect any personal information through the app. There is no account, sign-in or registration, no
-      advertising, no advertising ID, and no analytics, crash reporting or tracking of our own. We do not sell or share
-      personal information.
+      The app shows ads from <strong>Google AdMob</strong>: banners, full-screen ads (for example when the app opens
+      or after you finish an edit), ads you choose to watch before saving some designs, and ads inside the app’s
+      pages. To show, measure and protect these ads, the Google Mobile Ads SDK collects the following and shares it
+      with Google and its advertising partners:
+    </p>
+    <ul>
+      <li>Your IP address, which may be used to estimate your general location</li>
+      <li>How you interact with the app and with ads, such as app launches, taps and ad views</li>
+      <li>Diagnostic information, such as crash logs, app launch time and performance data</li>
+      <li>Device identifiers, such as the advertising ID and app set ID</li>
+    </ul>
+    <p>
+      Google uses this data to deliver ads, measure their performance, prevent fraud and, where you allow it,
+      personalize ads to your interests. Your photos are never used for ads.
+    </p>
+    <p>
+      <strong>Your choices.</strong> In the European Economic Area, the UK, Switzerland and other places where it is
+      required, the app asks for your consent through Google’s consent form before ads use your data for
+      personalization. You can change your choice at any time in the app under Settings &gt; Privacy choices. Anywhere,
+      you can reset or delete your advertising ID, or opt out of personalized ads, in your device’s Android settings.
+    </p>
+    <ul>
+      <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK
+        data disclosure</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that
+        use its services</a></li>
+    </ul>
+
+    <h2>6. Usage analytics and install attribution</h2>
+    <p>
+      <strong>Our own usage events.</strong> When you first open the app, it creates a random install ID. It is not
+      linked to your name, email address or phone number. The app sends the following to our service, together with
+      that install ID:
+    </p>
+    <ul>
+      <li>App use: opening the app, which tools you open, whether you picked a photo (not the photo itself), started
+        an edit, saved or left, and actions on the save screen</li>
+      <li>Ad events: when an ad could have been shown, ad requests, ads shown and clicked, and the ad revenue reported
+        by AdMob</li>
+      <li>App version, Android version, device model and app language</li>
+    </ul>
+    <p>
+      We use this to understand which features are used, to find and fix problems, and to decide how often ads are
+      shown. The app also sends the install ID, app version and install source when it fetches app settings, such as
+      ad settings.
+    </p>
+    <p>
+      <strong>Adjust.</strong> We use <strong>Adjust</strong> to measure which store page or ad campaign led to an
+      install. The Adjust SDK collects app sessions and launches, your advertising ID (or Android ID if no advertising
+      ID is available) and our install ID, and uses them for attribution, analytics and fraud prevention. See the
+      <a href="https://www.adjust.com/terms/privacy-policy/">Adjust Privacy Policy</a>.
+    </p>
+
+    <h2>7. Push notifications</h2>
+    <p>
+      The app uses <strong>Firebase Cloud Messaging</strong> from Google to receive notifications. Firebase creates an
+      installation ID and a messaging token for your device. The app sends the token to our service, together with the
+      install ID and whether notifications are turned on, so that we can send notifications. You can refuse the
+      notification permission or turn notifications off at any time in Android settings. See
+      <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.
+    </p>
+
+    <h2>8. Other information</h2>
+    <p>
+      We do not collect your name, email address, phone number, contacts or precise location through the app, and
+      there is no account, sign-in or registration. We do not sell personal information for money.
     </p>
     <p>
       If you contact us by email (for example via “Feedback” in the app), we will receive your email address and the
@@ -176,48 +253,54 @@
     </p>
     <p>
       The app stores a few things locally on your device, such as the thumbnails and the list of recently saved images
-      mentioned in Section 2. This data stays on your device and is deleted when you clear the app’s data or uninstall
-      the app.
+      mentioned in Section 2, the install ID, counters used to limit how often ads show, and usage events waiting to be
+      sent. This data is deleted when you clear the app’s data or uninstall the app.
     </p>
 
-    <h2>6. Users in the EEA, UK and Switzerland</h2>
+    <h2>9. Users in the EEA, UK and Switzerland</h2>
     <p>
-      Depending on where you live, you may have the right to access, correct, delete or restrict the processing of your
-      personal data, to object to processing, to data portability, and to lodge a complaint with your local data
-      protection authority. We do not hold personal data about you on our own systems, except emails you choose to send
-      us; to make a request about those, contact us (Section 11). Requests about the diagnostics collected by ML Kit
-      should be directed to Google; we are happy to help you with that.
+      We rely on your consent for personalized advertising, and on our legitimate interests to show non-personalized
+      ads, measure app use, attribute installs, send notifications you allowed, and prevent fraud. Depending on where
+      you live, you may have the right to access, correct, delete or restrict the processing of your personal data, to
+      object to processing, to data portability, to withdraw consent at any time (Section 5), and to lodge a complaint
+      with your local data protection authority. To make a request about the usage events or notification token we
+      hold, contact us (Section 14). Requests about data collected by Google (ML Kit, AdMob, Firebase) or Adjust can
+      also be made to them directly; we are happy to help.
     </p>
 
-    <h2>7. Users in the United States</h2>
+    <h2>10. Users in the United States</h2>
     <p>
-      We do not sell or share personal information, including for targeted advertising, as those terms are defined
-      under US state laws such as the California Consumer Privacy Act.
+      We do not sell personal information for money. Personalized ads shown through Google AdMob may count as
+      “sharing” personal information for cross-context behavioral advertising, or as “targeted advertising”, under US
+      state laws such as the California Consumer Privacy Act. To opt out, delete or reset your advertising ID, or turn
+      off ads personalization, in your device’s Android settings. You may also contact us to exercise your rights.
     </p>
 
-    <h2>8. Children’s privacy</h2>
+    <h2>11. Children’s privacy</h2>
     <p>
       Photo Editor is not directed to children under 13 (or under 16 in the EEA and UK), and we do not knowingly collect
       personal information from children. If you believe a child has provided us with personal information, please
       contact us and we will delete it.
     </p>
 
-    <h2>9. Data retention and security</h2>
+    <h2>12. Data retention, transfers and security</h2>
     <p>
       Since your photos and edits never leave your device, we do not retain them. Images you save remain in your gallery
-      until you delete them. Diagnostics collected by ML Kit are retained according to Google’s policies. We take
-      reasonable measures to protect the limited information we handle, such as feedback emails, but no method of
-      transmission or storage is completely secure.
+      until you delete them. We keep usage events and notification tokens only as long as needed for the purposes in
+      Sections 6 and 7, and then delete them. Data collected by Google and Adjust is retained according to their
+      policies. Our service and these providers may process data in countries other than yours. All data the app sends
+      is encrypted in transit (HTTPS). We take reasonable measures to protect the information we handle, but no method
+      of transmission or storage is completely secure.
     </p>
 
-    <h2>10. Changes to this Policy</h2>
+    <h2>13. Changes to this Policy</h2>
     <p>
       We may update this Policy from time to time, for example when we add features or new services. We will post the
       updated version on this page and change the “Last updated” date above. Significant changes will also be noted in
       the app or on its Google Play page.
     </p>
 
-    <h2>11. Contact us</h2>
+    <h2>14. Contact us</h2>
     <p>
       If you have questions about this Policy or want to exercise your privacy rights, contact us at
       <a href="mailto:sk01022897466@gmail.com">sk01022897466@gmail.com</a>.
